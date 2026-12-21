@@ -1,0 +1,12 @@
+{
+  "name": "formation-agentique",
+  "version": "2.0.0",
+  "private": true,
+  "description": "Plateforme d'inscription à la formation, hébergée sur Vercel avec une base Neon (PostgreSQL).",
+  "engines": { "node": ">=20" },
+  "scripts": { "dev": "vercel dev" },
+  "dependencies": {
+    "@neondatabase/serverless": "^1.2.2",
+    "nodemailer": "^10.6.8"
+  }
+}
