@@ -29,7 +29,20 @@
       ]
     },
     {
-      "source": "/(admin|acces|merci|api/(.*))",
+      "source": "/(admin|acces|merci)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "no-store"
+        },
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow"
+        }
+      ]
+    },
+    {
+      "source": "/api/(.*)",
       "headers": [
         {
           "key": "Cache-Control",
