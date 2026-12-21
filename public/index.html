@@ -1,0 +1,241 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Apprendre le développement Agentique · Formation en ligne</title>
+<meta name="description" content="Formation en ligne en direct : apprenez le développement agentique. Places limitées.">
+<meta property="og:title" content="Apprendre le développement Agentique">
+<meta property="og:description" content="En direct et en ligne. Places limitées.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#02071c">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wdth,wght@12..96,75..100,400..800&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add("js")</script>
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false"><defs>
+  <linearGradient id="hatR" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff4d57"/><stop offset=".6" stop-color="#d81f2e"/><stop offset="1" stop-color="#a50f1d"/></linearGradient>
+  <linearGradient id="fur" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#dfe8f6"/></linearGradient>
+  <radialGradient id="pom" cx=".38" cy=".35" r=".8"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#d5e1f3"/></radialGradient>
+  <symbol id="santa" viewBox="0 0 160 130">
+    <path d="M14 104C12 60 42 18 92 10c32-5 58 14 64 44-8-6-17-8-26-4-12 6-16 22-14 50z" fill="url(#hatR)"/>
+    <path d="M30 100C30 66 52 30 90 20c-22 18-30 48-26 82z" fill="#fff" opacity=".13"/>
+    <circle cx="150" cy="58" r="15" fill="url(#pom)"/>
+    <rect x="3" y="92" width="154" height="34" rx="17" fill="url(#fur)"/>
+    <path d="M14 112q10-6 20 0t20 0 20 0 20 0 20 0 20 0" fill="none" stroke="#c4d3ea" stroke-width="2" stroke-linecap="round" opacity=".8"/>
+  </symbol>
+</defs></svg>
+<a class="skip" href="#main" data-jump="main">Aller au contenu</a>
+<div class="prog" id="prog"></div>
+<canvas id="fx" aria-hidden="true"></canvas>
+<div class="wish" id="wish" aria-hidden="true"><span class="w1">Bonne et heureuse</span><b class="w2">année <i>2027</i></b></div>
+<div class="bg" aria-hidden="true"><i class="a1"></i><i class="a2"></i><i class="a3"></i></div>
+<div class="grain" aria-hidden="true"></div>
+
+<nav class="nav" id="nav" aria-label="Navigation principale">
+  <a class="logo" href="#" id="logo"><i></i>Formation Agentique</a>
+  <a class="l" href="#how" data-jump="how">Le principe</a>
+  <a class="l" href="#vivre" data-jump="vivre">Le contenu</a>
+  <a class="l" href="#tarif" data-jump="tarif">Tarif</a>
+  <a class="l" href="#faq" data-jump="faq">FAQ</a>
+  <button class="btn lemon sm mag" type="button" data-open>S’inscrire</button>
+</nav>
+
+<main id="main">
+<header class="hero" id="hero">
+  <canvas id="net" aria-hidden="true"></canvas>
+  <div class="glow" aria-hidden="true"></div>
+  <div class="w hw">
+    <div class="pill"><b></b><span><span data-bind="dateLabel">Vendredi 8 janvier 2027</span><span class="tm"> · <span data-bind="timeLabel">9 h GMT</span></span></span></div>
+
+    <button type="button" class="nye-chip" id="nyeChip" aria-label="Bonne et heureuse année 2027. Relancer le feu d’artifice"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2l1.9 6.1L20 10l-6.1 1.9L12 18l-1.9-6.1L4 10l6.1-1.9zM19 15l.9 2.1L22 18l-2.1.9L19 21l-.9-2.1L16 18l2.1-.9z"/></svg>Bonne et heureuse année <b>2027</b></button>
+
+    <svg class="sticker" id="sticker" viewBox="0 0 200 200" role="img" aria-label="6 places seulement">
+      <defs><path id="circ" d="M100,100 m-74,0 a74,74 0 1,1 148,0 a74,74 0 1,1 -148,0"/></defs>
+      <circle cx="100" cy="100" r="98" fill="#2f6bff"/>
+      <g class="ring"><text font-size="13" font-weight="800" fill="#fff"><textPath id="ringTxt" href="#circ" textLength="456" lengthAdjust="spacing">6 PLACES ✦ EN DIRECT ✦ 8 JANVIER ✦ SESSION UNIQUE ✦</textPath></text></g>
+      <text x="100" y="128" text-anchor="middle" font-size="84" font-weight="800" fill="#f4ee5b" class="six" data-bind="seatsMax">6</text>
+      <use class="hat" href="#santa" x="-18" y="-36" width="100" height="81" transform="rotate(-24 32 4)"/>
+    </svg>
+
+    <h1 aria-label="Apprendre le développement Agentique">
+      <span class="line" aria-hidden="true"><span>Apprendre le</span></span>
+      <span class="line" aria-hidden="true"><span>développement</span></span>
+      <span class="line key" aria-hidden="true"><span id="scr">Agentique</span></span>
+    </h1>
+
+    <div class="hgrid">
+      <div class="hl">
+        <p class="sub" data-bind="subtitle">Sans coder, en une session, même si vous débutez.</p>
+        <div class="seats"><span class="d" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></span><b id="seatsLine">Seulement 6 places</b></div>
+        <div class="ctas">
+          <button class="btn lemon big mag" type="button" data-open id="cta1">Je m’inscris · <span data-bind="priceF">10 000 F</span></button>
+          <a class="btn ghost big" href="#how" data-jump="how">Voir le principe ↓</a>
+        </div>
+        <div class="trust"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="11" width="16" height="10" rx="3"/><path d="M8 11V8a4 4 0 018 0v3"/></svg>Paiement sécurisé · accès envoyé par e-mail</div>
+        <div class="count" id="count" role="timer" aria-label="Temps restant avant la formation"></div>
+      </div>
+
+      <div class="stage" id="stage" role="img" aria-label="Démonstration animée : des agents planifient, construisent, testent, corrigent puis livrent une application de rendez-vous pour un salon de coiffure.">
+        <div class="console">
+          <div class="cbar"><i></i><i></i><i></i><span>mission.agentique</span><em id="stat">en attente</em></div>
+          <div class="goal"><small>OBJECTIF</small><p id="goalTxt"></p></div>
+          <ul class="lanes" id="lanes"></ul>
+          <div class="code" id="code" aria-hidden="true"></div>
+        </div>
+        <div class="pv" id="pv" data-s="0" aria-hidden="true">
+          <div class="pv-h">Salon Élégance <span>En ligne</span></div>
+          <div class="pv-r sk">Coupe <em>5 000 F</em></div>
+          <div class="pv-r sk">Tresses <em>8 000 F</em></div>
+          <div class="pv-r sk">Soin <em>4 000 F</em></div>
+          <div class="pv-b">Réserver</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<div class="mq" aria-hidden="true">
+  <div class="row"><div class="run">
+    <span>Planifier</span><span class="f">Construire</span><span>Tester</span><span class="f">Corriger</span><span>Livrer</span>
+    <span>Planifier</span><span class="f">Construire</span><span>Tester</span><span class="f">Corriger</span><span>Livrer</span>
+    <span>Planifier</span><span class="f">Construire</span><span>Tester</span><span class="f">Corriger</span><span>Livrer</span>
+    <span>Planifier</span><span class="f">Construire</span><span>Tester</span><span class="f">Corriger</span><span>Livrer</span>
+  </div></div>
+  <div class="row rev"><div class="run">
+    <span class="f"><span data-bind="seatsMax">6</span> places</span><span>En direct</span><span class="f" data-bind="dateShort">8 janvier</span><span>Sans coder</span><span class="f">Session unique</span>
+    <span class="f"><span data-bind="seatsMax">6</span> places</span><span>En direct</span><span class="f" data-bind="dateShort">8 janvier</span><span>Sans coder</span><span class="f">Session unique</span>
+    <span class="f"><span data-bind="seatsMax">6</span> places</span><span>En direct</span><span class="f" data-bind="dateShort">8 janvier</span><span>Sans coder</span><span class="f">Session unique</span>
+    <span class="f"><span data-bind="seatsMax">6</span> places</span><span>En direct</span><span class="f" data-bind="dateShort">8 janvier</span><span>Sans coder</span><span class="f">Session unique</span>
+  </div></div>
+</div>
+
+<section id="how" class="how">
+  <div class="w hwrap">
+    <div class="hside">
+      <p class="eyebrow">Le principe</p>
+      <h2>Vous fixez l’objectif. Vos agents font le reste.</h2>
+      <p class="lead">Le développement agentique change votre rôle : vous ne tapez plus chaque ligne, vous dirigez. Vous confiez une mission, des agents la découpent, l’écrivent, la testent et la corrigent, pendant que vous gardez la main sur le résultat.</p>
+      <p class="lead">En une session, vous voyez ce travail en direct et vous repartez avec une méthode que vous pouvez refaire seul.</p>
+      <div class="ctas"><button class="btn mag" type="button" data-open>Réserver ma place</button></div>
+    </div>
+    <ol class="steps" id="flow">
+      <li class="st on"><span class="num" aria-hidden="true">01</span><div><h3>Vous donnez la mission</h3><p>Une phrase : ce que l’application doit permettre.</p></div></li>
+      <li class="st"><span class="num" aria-hidden="true">02</span><div><h3>Les agents exécutent</h3><p>Ils planifient, construisent, testent et corrigent leurs propres erreurs.</p></div></li>
+      <li class="st"><span class="num" aria-hidden="true">03</span><div><h3>Vous validez</h3><p>Vous regardez le résultat, demandez un ajustement, puis vous livrez.</p></div></li>
+    </ol>
+  </div>
+</section>
+
+<section id="vivre" class="viv">
+  <div class="w">
+    <div class="rv">
+      <p class="eyebrow">Au programme</p>
+      <h2>Ce que vous y vivez.</h2>
+      <p class="lead">Un aperçu seulement. Le détail se découvre en direct.</p>
+    </div>
+
+    <div class="coach rv">
+      <div class="ph"><img src="formateur.jpg" width="680" height="548" alt="Adnel ARIORI, le formateur, souriant, mains jointes" loading="lazy"><svg class="hat hat-photo" viewBox="0 0 160 130" aria-hidden="true"><use href="#santa"/></svg></div>
+      <div>
+        <h3 data-bind="trainer">Adnel ARIORI</h3>
+        <p>Formateur · développement agentique</p>
+        <button class="btn lemon sm mag" type="button" data-open>Réserver ma place</button>
+      </div>
+    </div>
+
+    <div class="bento">
+      <article class="t t1 rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="18"/><path d="M31 17l-5 11-9 3 5-11z"/></svg><h3>Diriger plutôt que taper</h3><p>Donner une mission claire et garder le contrôle.</p></article>
+      <article class="t t2 rv"><div class="mini" aria-hidden="true"><i></i><i></i><i></i></div><h3>Voir les agents travailler</h3><p>Un projet réel construit sous vos yeux.</p></article>
+      <article class="t t3 rv"><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="16" cy="24" r="8"/><path d="M24 24h20M38 24v8M32 24v6"/></svg><h3>Repartir avec votre méthode</h3><p>De quoi lancer votre propre projet dès le lendemain.</p></article>
+      <article class="t t4 rv"><div class="big6"><span data-bind="seatsMax" data-count>6</span></div><div class="sg" id="sg" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div><h3>places, pas une de plus</h3><p>Pour que chacun soit suivi de près.</p></article>
+      <article class="t t5 rv"><div class="bigd"><span data-bind="day2">08</span><small data-bind="mon3">JAN</small></div><h3>En direct, en ligne</h3><p><span data-bind="timeLabel">9 h GMT</span> · session unique</p></article>
+      <article class="t t6 rv"><svg viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="21" width="30" height="21" rx="5"/><path d="M15 21v-6a9 9 0 0118 0v6"/><circle cx="24" cy="31" r="2.5"/></svg><h3>Et la suite</h3><p>Réservée aux personnes présentes.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="tarif" class="price">
+  <div class="w">
+    <div class="rv" style="text-align:center">
+      <p class="eyebrow">Tarif</p>
+      <h2>Une place, un seul tarif.</h2>
+      <p class="lead" style="margin:0 auto">Formation en ligne, en direct · <span data-bind="dateLabel">Vendredi 8 janvier 2027</span></p>
+    </div>
+    <div class="ticket rv">
+      <div class="tl">
+        <span class="badge" id="badge">−5 000 F CFA</span>
+        <div class="old" id="old">15 000 F CFA</div>
+        <div class="now"><span id="nowv" data-count>10 000</span><small>F CFA</small></div>
+        <ul>
+          <li>Formation en direct, en ligne</li>
+          <li>Paiement sécurisé en ligne</li>
+          <li>Lien de la formation et groupe WhatsApp privé envoyés après paiement</li>
+        </ul>
+        <button class="btn lemon big mag" type="button" data-open style="width:100%">Je m’inscris et je paie</button>
+      </div>
+      <div class="tr">
+        <div class="big6s"><span data-bind="seatsMax">6</span></div>
+        <b>places seulement</b>
+        <div class="sg" id="sg2" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+        <p id="seatsLeftTxt">Un petit groupe, pour un suivi de près.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" class="faq">
+  <div class="w" style="max-width:880px">
+    <p class="eyebrow rv">FAQ</p>
+    <h2 class="rv">Infos pratiques.</h2>
+    <details><summary>Que faut-il préparer ?</summary><p>Un ordinateur (ou un téléphone) avec une connexion internet, et une adresse Gmail pour créer vos comptes pendant la formation. Aucune connaissance en code n’est nécessaire.</p></details>
+    <details><summary>Combien de places sont disponibles ?</summary><p><span data-bind="seatsMax">6</span> places, pas une de plus, pour que chacun soit suivi. Elles sont attribuées dans l’ordre des paiements confirmés.</p></details>
+    <details><summary>Où se déroule la formation ?</summary><p>En ligne, en direct. Le lien d’accès vous est envoyé par e-mail dès que votre paiement est confirmé, avec l’invitation au groupe WhatsApp privé des participants.</p></details>
+    <details><summary>Comment se passe le paiement ?</summary><p>Après avoir rempli le formulaire, vous êtes redirigé vers la page de paiement sécurisée. Une fois le paiement confirmé, vous recevez vos liens par e-mail et sur votre page personnelle.</p></details>
+    <details><summary>J’ai payé mais je n’ai rien reçu.</summary><p>Vérifiez vos courriers indésirables. Si rien n’est arrivé, contactez-nous avec l’e-mail utilisé pour l’inscription. Ne payez pas une deuxième fois.</p></details>
+  </div>
+</section>
+
+<section class="final" aria-labelledby="fin">
+  <div class="w rv">
+    <h2 id="fin">On se voit le <em data-bind="dateShort">8 janvier</em> ?</h2>
+    <p class="lead"><span data-bind="seatsMax">6</span> places, une session en direct, un résultat que vous livrez.</p>
+    <div class="ctas"><button class="btn lemon big mag" type="button" data-open>Je m’inscris · <span data-bind="priceF">10 000 F</span></button></div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <div class="w">
+    <nav class="flinks" aria-label="Pied de page"><a href="#how" data-jump="how">Le principe</a><a href="#vivre" data-jump="vivre">Le contenu</a><a href="#tarif" data-jump="tarif">Tarif</a><a href="#faq" data-jump="faq">FAQ</a></nav>
+    <p>© <span id="yr">2026</span> · Formation en ligne, en direct</p>
+    <p id="contacts" class="fc"></p>
+  </div>
+</footer>
+
+<div class="ov" id="ov">
+  <div class="modal" role="dialog" aria-modal="true" aria-labelledby="mt" aria-describedby="md">
+    <button type="button" class="x" id="close" aria-label="Fermer la fenêtre">×</button>
+    <form id="form" novalidate>
+      <h3 id="mt">Réservez votre place.</h3>
+      <p id="md" class="mp">Il reste <b data-bind="seatsLeft">6</b> places. Vous serez redirigé vers le paiement sécurisé.</p>
+      <label for="name">Nom complet</label>
+      <input id="name" name="name" autocomplete="name" required aria-describedby="e-name" aria-invalid="false"><div class="fe" id="e-name" role="alert"></div>
+      <label for="email">Adresse e-mail</label>
+      <input id="email" name="email" type="email" inputmode="email" autocomplete="email" required aria-describedby="e-email" aria-invalid="false"><div class="fe" id="e-email" role="alert"></div>
+      <label for="phone">Numéro WhatsApp</label>
+      <input id="phone" name="phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="+229 …" required aria-describedby="e-phone" aria-invalid="false"><div class="fe" id="e-phone" role="alert"></div>
+      <div class="fe form" id="e-form" role="alert"></div>
+      <button class="btn lemon big" id="go" type="submit" style="width:100%;margin-top:14px">Continuer vers le paiement</button>
+      <p class="fine">Vos informations servent uniquement à vous envoyer l’accès à la formation.</p>
+    </form>
+  </div>
+</div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="site.js"></script>
+</body>
+</html>
